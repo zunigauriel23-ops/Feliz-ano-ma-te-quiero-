@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carta de Año Nuevo</title>
+  <title>Feliz Año Nuevo, Ma</title>
   <style>
     :root {
-      --bg-top: #141820;
-      --bg-bot: #232936;
-      --card: #faf7f2;
-      --ink: #1f242d;
-      --muted: #5e6775;
-      --line: #d7dee8;
-      --ribbon: #b85d43;
-      --ribbon-dark: #8e432e;
-      --env: #2f384a;
-      --env-flap: #3b465c;
+      --bg-top: #2a141d;
+      --bg-bot: #472130;
+      --card: #fff8fa;
+      --ink: #2c161e;
+      --muted: #7a4f5e;
+      --line: #f0d6df;
+      --ribbon: #c95b7a;
+      --ribbon-dark: #8f2d4b;
+      --env: #7c2d46;
+      --env-flap: #9c3b59;
     }
 
     * {
@@ -27,7 +27,10 @@
       min-height: 100vh;
       font-family: "Georgia", "Times New Roman", serif;
       color: var(--ink);
-      background: linear-gradient(165deg, var(--bg-top), var(--bg-bot));
+      background:
+        radial-gradient(circle at 18% 12%, rgba(255, 182, 203, 0.16), transparent 42%),
+        radial-gradient(circle at 85% 88%, rgba(219, 112, 147, 0.18), transparent 45%),
+        linear-gradient(165deg, var(--bg-top), var(--bg-bot));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -44,7 +47,7 @@
       gap: 28px;
     }
 
-    /* Sobre horizontal con cinta */
+    /* Sobre con temática de rosas */
     .env-trigger {
       width: 100%;
       max-width: 440px;
@@ -58,7 +61,7 @@
       aspect-ratio: 16 / 9;
       background: var(--env);
       border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 214, 228, 0.25);
       overflow: hidden;
       display: flex;
       align-items: center;
@@ -111,7 +114,7 @@
       color: var(--ribbon-dark);
       display: grid;
       place-items: center;
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       border: 3px solid var(--ribbon);
       transition: transform 0.3s ease, opacity 0.3s ease;
     }
@@ -121,12 +124,12 @@
       transform: scale(0.65);
     }
 
-    /* Hoja tipo libreta con margen */
+    /* Hoja con borde de rosas */
     .sheet {
       width: 100%;
       background: var(--card);
       border-radius: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 2px solid #eab8c8;
       padding: clamp(24px, 5vw, 48px) clamp(24px, 5vw, 48px) clamp(24px, 5vw, 48px) clamp(44px, 7vw, 68px);
       position: relative;
       display: none;
@@ -142,7 +145,7 @@
       bottom: 0;
       left: clamp(26px, 4.5vw, 44px);
       width: 2px;
-      background: rgba(184, 93, 67, 0.38);
+      background: rgba(196, 79, 118, 0.42);
     }
 
     .sheet.visible {
@@ -160,6 +163,13 @@
       }
     }
 
+    .rose-divider {
+      text-align: center;
+      color: var(--ribbon-dark);
+      font-size: 1.15rem;
+      letter-spacing: 0.35em;
+    }
+
     .meta {
       font-family: system-ui, -apple-system, sans-serif;
       font-size: 0.85rem;
@@ -172,11 +182,12 @@
       margin: 0;
       font-size: clamp(1.45rem, 3.2vw, 2rem);
       font-weight: 600;
+      color: var(--ribbon-dark);
     }
 
     .body-text {
       margin: 0;
-      font-size: clamp(1.05rem, 2.2vw, 1.22rem);
+      font-size: clamp(1.08rem, 2.2vw, 1.25rem);
       line-height: 1.8;
       white-space: pre-wrap;
     }
@@ -196,8 +207,8 @@
 
     .frame {
       margin: 0;
-      background: #ffffff;
-      border: 1px solid var(--line);
+      background: #fffdfd;
+      border: 1.5px solid var(--line);
       border-radius: 12px;
       padding: 8px;
     }
@@ -220,19 +231,19 @@
     .spark {
       position: fixed;
       pointer-events: none;
-      font-size: 1.2rem;
-      animation: rise 1.9s ease-out forwards;
+      font-size: 1.3rem;
+      animation: rise 2s ease-out forwards;
       z-index: 40;
     }
 
     @keyframes rise {
       0% {
         opacity: 1;
-        transform: translateY(0) scale(0.9);
+        transform: translateY(0) scale(0.9) rotate(0deg);
       }
       100% {
         opacity: 0;
-        transform: translateY(-135px) scale(1.25);
+        transform: translateY(-140px) scale(1.25) rotate(16deg);
       }
     }
   </style>
@@ -243,14 +254,15 @@
       <div class="env" id="env">
         <div class="env-top"></div>
         <div class="env-band"></div>
-        <div class="medallion">✨</div>
+        <div class="medallion">🌹</div>
       </div>
     </div>
 
     <article class="sheet" id="sheet">
       <div class="meta">1 de enero de 2027</div>
-      <h1 class="title">Feliz Año Nuevo, Pa</h1>
-      <p class="body-text">gracias por todo el esfuerzos que hiciste por nosotros, gracias por todo y haber si un día nos vemos pa 🫂❤️</p>
+      <h1 class="title">Para Ma 🌹</h1>
+      <p class="body-text">feliz año nuevo ma, a ver cuándo nos vemos 😸🫂❤️</p>
+      <div class="rose-divider">🌹 🌷 🌹</div>
 
       <div class="gallery">
         <figure class="frame">
@@ -272,15 +284,15 @@
     let opened = false;
 
     function launchSparks() {
-      const glyphs = ["✨", "❤️", "🫂", "🎆"];
-      for (let i = 0; i < 12; i++) {
+      const glyphs = ["🌹", "🌷", "❤️", "😸", "🫂"];
+      for (let i = 0; i < 14; i++) {
         const s = document.createElement("span");
         s.className = "spark";
         s.textContent = glyphs[i % glyphs.length];
         s.style.left = Math.random() * 90 + 5 + "vw";
         s.style.top = Math.random() * 35 + 45 + "vh";
         document.body.appendChild(s);
-        setTimeout(() => s.remove(), 1900);
+        setTimeout(() => s.remove(), 2000);
       }
     }
 
@@ -293,4 +305,3 @@
   </script>
 </body>
 </html>
-
